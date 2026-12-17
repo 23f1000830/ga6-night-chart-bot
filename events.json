@@ -224,8 +224,8 @@
   "text": "3 status checks in a row failed (InvalidURL: URL can't contain control characters. \"/night-chart-status?o4505424418701312.ingest.us.sentry.io/api/4508005438455808/envelope/?sentry_version=7&sentry_key=f9b7)"
  },
  {
-  "id": "1797495635576-actions",
-  "t": "2026-12-17T08:20:35Z",
+  "id": "1797516687515-actions",
+  "t": "2026-12-17T14:11:27Z",
   "host": "actions",
   "level": "warn",
   "kind": "takeover",
