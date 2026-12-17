@@ -222,5 +222,13 @@
   "level": "error",
   "kind": "status_error",
   "text": "3 status checks in a row failed (InvalidURL: URL can't contain control characters. \"/night-chart-status?o4505424418701312.ingest.us.sentry.io/api/4508005438455808/envelope/?sentry_version=7&sentry_key=f9b7)"
+ },
+ {
+  "id": "1797495635576-actions",
+  "t": "2026-12-17T08:20:35Z",
+  "host": "actions",
+  "level": "warn",
+  "kind": "takeover",
+  "text": "AWS watcher went quiet \u2014 GitHub Actions backup is now checking every 30s"
  }
 ]

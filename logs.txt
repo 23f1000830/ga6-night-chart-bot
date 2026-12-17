@@ -13192,3 +13192,5 @@
 2026-12-17 08:11:04 status error: InvalidURL URL can't contain control characters. "/night-chart-status?o4505424418701312.ingest.us.sentry.io/api/4508005438455808/envelope/?sentry_version=7&sentry_key=f9b7
 2026-12-17 08:11:34 status error: InvalidURL URL can't contain control characters. "/night-chart-status?o4505424418701312.ingest.us.sentry.io/api/4508005438455808/envelope/?sentry_version=7&sentry_key=f9b7
 2026-12-17 08:12:05 status error: InvalidURL URL can't contain control characters. "/night-chart-status?o4505424418701312.ingest.us.sentry.io/api/4508005438455808/envelope/?sentry_version=7&sentry_key=f9b7
+2026-12-17 08:20:35 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
+2026-12-17 08:20:35 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
